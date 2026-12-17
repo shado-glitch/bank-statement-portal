@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Onkgopotse Diseko">
+    <meta name="description" content="The Black Bank Account Registration">
+
+    <title>Register an Account | Black Bank</title>
+
+    <link rel="stylesheet" href="css/styles2.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Account Registration</h1>
+        <p>Open an account with Black Bank</p>
+    </header>
+
+    <main>
+
+        <form method="POST" action="/" enctype="application/x-www-form-urlencoded">
+
+            <label for="fullname">Full Name as it appears on ID</label>
+            <input name="name" type="text" id="fullname" required>
+
+            <label for="username">Choose a username</label>
+            <input name="user" type="text" id="username" required>
+
+            <label for="email">Email Address</label>
+            <input name="email" type="email" id="email" required>
+
+            <label for="phonenumber">Phone Number</label>
+            <input name="phonenumber" type="tel" id="phonenumber" required>
+
+            <label for="password">Enter your password</label>
+            <input name="password" type="password" id="password"
+                   minlength="8" required>
+
+            <label for="confirmpassword">Confirm your password</label>
+            <input name="confirmpassword" type="password"
+                   id="confirmpassword" minlength="8" required>
+
+            <button id="submit" type="submit">Create Account</button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
